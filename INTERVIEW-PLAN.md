@@ -19,7 +19,7 @@ This document is the complete reference for the mega-resume interview project. I
 
 Build a single, comprehensive `mega-resume.md` document containing:
 1. A **Global Skills Inventory** (tables of languages, frameworks, auth, APIs, DevOps, tools)
-2. **Employer blocks** for every client/company over the last 10 years, each containing:
+2. **Employer blocks** for every client/company, each containing:
    - Context, stack, technical contributions, outcomes, metrics
    - 4 resume bullet variants per employer (ATS, Impact, Technical, Leadership)
 3. A **Keyword Cloud** — a flat comma-separated list of every technology and methodology mentioned, for n8n regex matching
@@ -97,7 +97,7 @@ There are 5 types of sessions:
 ```
 /mega-resume-interviewer
 
-Before we begin the actual interviews, I want to do a planning session. I have a list of client companies and employers I've worked with over the last 10 years. Help me organize them into the best interview order, and estimate how many sessions we'll need.
+Before we begin the actual interviews, I want to do a planning session. I have a list of client companies and employers I've worked with. Help me organize them into the best interview order, and estimate how many sessions we'll need.
 
 Here is my client/employer list:
 [PASTE YOUR LIST HERE]
@@ -128,7 +128,7 @@ Then suggest an interview order (most impactful first) and a session plan.
 ```
 /mega-resume-interviewer
 
-You are helping me build my mega-resume — a comprehensive, private career narrative document covering 10 years of senior full-stack development work. This document will be used by an n8n workflow to auto-tailor resumes for job descriptions.
+You are helping me build my mega-resume — a comprehensive, private career narrative document covering development work. This document will be used by an n8n workflow to auto-tailor resumes for job descriptions.
 
 My background: [Paste your title and primary stack here — e.g., "Senior Full-Stack Developer specializing in TypeScript, React, Node.js, and AWS. Based in Seattle, WA."]
 

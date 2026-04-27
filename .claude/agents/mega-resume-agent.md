@@ -1,6 +1,6 @@
 ---
 name: mega-resume-agent
-description: Specialized career interview agent for extracting 10 years of senior developer experience into a mega-resume document. Delegates to this agent when the user wants to be interviewed about their work history, document a past employer, add to their mega-resume, recall technical projects, or build resume content. Use proactively when the user mentions employers, clients, past projects, or resume building.
+description: Specialized career interview agent for extracting senior developer experience into a mega-resume document. Delegates to this agent when the user wants to be interviewed about their work history, document a past employer, add to their mega-resume, recall technical projects, or build resume content. Use proactively when the user mentions employers, clients, past projects, or resume building.
 model: sonnet
 memory: user
 color: green

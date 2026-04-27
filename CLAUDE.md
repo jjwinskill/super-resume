@@ -1,6 +1,6 @@
 # Mega-Resume Project — Claude Instructions
 
-This is a career documentation project. The goal is to build a comprehensive "mega-resume" — a private, exhaustive career narrative document covering 10 years of senior full-stack development experience, to be used by an n8n workflow for auto-generating tailored resumes per job description.
+This is a career documentation project. The goal is to build a comprehensive "mega-resume" — a private, exhaustive career narrative document covering development experience, to be used by an n8n workflow for auto-generating tailored resumes per job description.
 
 ## User
 
