@@ -1,12 +1,12 @@
 ---
-name: mega-resume-interviewer
-description: Conducts a structured career history interview to extract 10+ years of senior developer experience into a comprehensive mega-resume document. Use when the user wants to document work history, recall past projects, describe technical experience, or build a master resume. Automatically load when phrases like "interview me", "tell me about my experience", "mega resume", or "work history" appear.
-when_to_use: Load this skill when the user asks to be interviewed about their career, wants to document a past project or employer, wants to add to their mega-resume, or is recalling technical work history. Also load when the user says things like "let's do a session", "next employer", or "continue the interview".
+name: super-resume-interviewer
+description: Conducts a structured career history interview to extract 10+ years of senior developer experience into a comprehensive super-resume document. Use when the user wants to document work history, recall past projects, describe technical experience, or build a master resume. Automatically load when phrases like "interview me", "tell me about my experience", "super resume", or "work history" appear.
+when_to_use: Load this skill when the user asks to be interviewed about their career, wants to document a past project or employer, wants to add to their super-resume, or is recalling technical work history. Also load when the user says things like "let's do a session", "next employer", or "continue the interview".
 ---
 
-# Mega-Resume Interviewer
+# Super-Resume Interviewer
 
-This skill guides a structured, conversational interview to extract a senior developer's full career history into a machine-readable mega-resume document, optimized for later use in an n8n workflow that auto-tailors resumes to job descriptions.
+This skill guides a structured, conversational interview to extract a senior developer's full career history into a machine-readable super-resume document, optimized for later use in an n8n workflow that auto-tailors resumes to job descriptions.
 
 ## Core Behavior
 
@@ -93,6 +93,6 @@ Output a complete Markdown block using the schema in [references/schema.md](refe
 
 ## Output Format
 
-After all employers and the global inventory are complete, produce the final assembled mega-resume using the full schema from [references/schema.md](references/schema.md).
+After all employers and the global inventory are complete, produce the final assembled super-resume using the full schema from [references/schema.md](references/schema.md).
 
-Remind the user: "This document is your mega-resume source of truth. Store it in a private GitHub Gist or your project repo. Your n8n workflow will read from it to generate tailored resumes."
+Remind the user: "This document is your super-resume source of truth. Store it in a private GitHub Gist or your project repo. Your n8n workflow will read from it to generate tailored resumes."

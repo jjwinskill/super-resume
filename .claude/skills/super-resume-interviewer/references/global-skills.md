@@ -1,6 +1,6 @@
 # Global Skills Inventory — Interview Guide
 
-Run this session after all employer blocks are complete. This builds the top-level skills inventory that appears at the beginning of the mega-resume and is used by the n8n workflow to quickly match against job descriptions.
+Run this session after all employer blocks are complete. This builds the top-level skills inventory that appears at the beginning of the super-resume and is used by the n8n workflow to quickly match against job descriptions.
 
 ---
 
@@ -151,7 +151,7 @@ Capture:
 
 ## Output Format
 
-After this session, produce a `## Global Skills Inventory` section in the mega-resume using this structure:
+After this session, produce a `## Global Skills Inventory` section in the super-resume using this structure:
 
 ```markdown
 ## Global Skills Inventory

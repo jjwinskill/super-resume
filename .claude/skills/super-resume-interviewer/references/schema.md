@@ -1,4 +1,4 @@
-# Mega-Resume Employer Block Schema
+# Super-Resume Employer Block Schema
 
 Use this schema to produce the Markdown output block after each employer interview session. Fill in every field that was mentioned; mark fields explicitly as `[NOT DISCUSSED]` if they were not covered so a future session can fill them in.
 

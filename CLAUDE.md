@@ -1,6 +1,6 @@
-# Mega-Resume Project — Claude Instructions
+# Super-Resume Project — Claude Instructions
 
-This is a career documentation project. The goal is to build a comprehensive "mega-resume" — a private, exhaustive career narrative document covering development experience, to be used by an n8n workflow for auto-generating tailored resumes per job description.
+This is a career documentation project. The goal is to build a comprehensive "super-resume" — a private, exhaustive career narrative document covering development experience, to be used by an n8n workflow for auto-generating tailored resumes per job description.
 
 ## User
 
@@ -13,23 +13,23 @@ This is a career documentation project. The goal is to build a comprehensive "me
 
 ## Project Files
 
-- `mega-resume.md` — The master document. This is the output. Build it incrementally.
+- `super-resume.md` — The master document. This is the output. Build it incrementally.
 - `employers.md` — Running list of employers/clients with session status (pending / in-progress / done)
 - `session-notes.md` — Raw notes from each session before they're formatted
-- `.claude/skills/mega-resume-interviewer/` — The interview skill
-- `.claude/agents/mega-resume-agent.md` — The dedicated interview agent
+- `.claude/skills/super-resume-interviewer/` — The interview skill
+- `.claude/agents/super-resume-agent.md` — The dedicated interview agent
 
 ## Session Protocol
 
 When entering this project:
 1. Read `employers.md` to check which sessions are complete
-2. Read the latest entries in `mega-resume.md` for context on what's been captured
+2. Read the latest entries in `super-resume.md` for context on what's been captured
 3. Remind the user where we left off and what's next
-4. Use the `mega-resume-interviewer` skill or `mega-resume-agent` for interview sessions
+4. Use the `super-resume-interviewer` skill or `super-resume-agent` for interview sessions
 
 ## Document Standards
 
-The mega-resume uses structured Markdown with these conventions:
+The super-resume uses structured Markdown with these conventions:
 - H2 (`##`) for major sections
 - H3 (`###`) for each employer block (format: `Company | Role | Date Range`)
 - Bold for all field labels

@@ -1,13 +1,15 @@
-# Mega-Resume Interview Plan
+# Super-Resume Interview Plan
+
 **[Your Name] — [Your Title]**
-*Last Updated: [Month Year]*
+_Last Updated: [Month Year]_
 
 ---
 
 ## Overview
 
-This document is the complete reference for the mega-resume interview project. It covers:
-- The goal and intended use of the mega-resume
+This document is the complete reference for the super-resume interview project. It covers:
+
+- The goal and intended use of the super-resume
 - The full file/folder structure to set up in VSCode/Claude Code
 - How to run each type of session
 - The prompts for each session type, ready to copy-paste
@@ -17,7 +19,8 @@ This document is the complete reference for the mega-resume interview project. I
 
 ## Goal
 
-Build a single, comprehensive `mega-resume.md` document containing:
+Build a single, comprehensive `super-resume.md` document containing:
+
 1. A **Global Skills Inventory** (tables of languages, frameworks, auth, APIs, DevOps, tools)
 2. **Employer blocks** for every client/company, each containing:
    - Context, stack, technical contributions, outcomes, metrics
@@ -33,8 +36,8 @@ This document becomes the source of truth for an n8n workflow that auto-generate
 ### 1. Create the project directory
 
 ```bash
-mkdir ~/mega-resume
-cd ~/mega-resume
+mkdir ~/super-resume
+cd ~/super-resume
 git init
 ```
 
@@ -43,17 +46,17 @@ git init
 Place the files from this package at:
 
 ```
-~/mega-resume/
+~/super-resume/
 ├── CLAUDE.md                          ← Project instructions for Claude
 ├── employers.md                       ← Session tracker (fill in your employers)
-├── mega-resume.md                     ← The output (starts empty)
+├── super-resume.md                     ← The output (starts empty)
 ├── session-notes.md                   ← Raw notes scratch pad
 ├── INTERVIEW-PLAN.md                  ← This document
 └── .claude/
     ├── agents/
-    │   └── mega-resume-agent.md       ← Dedicated interview agent
+    │   └── super-resume-agent.md       ← Dedicated interview agent
     └── skills/
-        └── mega-resume-interviewer/
+        └── super-resume-interviewer/
             ├── SKILL.md               ← Main skill
             └── references/
                 ├── schema.md          ← Employer block output template
@@ -67,10 +70,10 @@ Open `employers.md` and replace the placeholder rows with your actual list of em
 ### 4. Open in Claude Code (VSCode)
 
 ```bash
-code ~/mega-resume
+code ~/super-resume
 ```
 
-Claude will automatically discover `CLAUDE.md` and the skill/agent files. The `mega-resume-interviewer` skill and `mega-resume-agent` will be available in your next session.
+Claude will automatically discover `CLAUDE.md` and the skill/agent files. The `super-resume-interviewer` skill and `super-resume-agent` will be available in your next session.
 
 ---
 
@@ -78,13 +81,13 @@ Claude will automatically discover `CLAUDE.md` and the skill/agent files. The `m
 
 There are 5 types of sessions:
 
-| Session Type | When | Prompt File |
-|-------------|------|-------------|
-| **Session Zero** | Before anything else | `assets/session-zero.md` |
-| **Employer Session** | One per employer/client | `assets/session-starter.md` |
-| **Global Skills Inventory** | After all employers done | `assets/global-skills-prompt.md` |
-| **Final Assembly** | Very last step | `assets/final-assembly-prompt.md` |
-| **Add-On Session** | Anytime — fill in gaps | See below |
+| Session Type                | When                     | Prompt File                       |
+| --------------------------- | ------------------------ | --------------------------------- |
+| **Session Zero**            | Before anything else     | `assets/session-zero.md`          |
+| **Employer Session**        | One per employer/client  | `assets/session-starter.md`       |
+| **Global Skills Inventory** | After all employers done | `assets/global-skills-prompt.md`  |
+| **Final Assembly**          | Very last step           | `assets/final-assembly-prompt.md` |
+| **Add-On Session**          | Anytime — fill in gaps   | See below                         |
 
 ---
 
@@ -94,8 +97,9 @@ There are 5 types of sessions:
 **Goal:** Organize your employer list into the best interview order. Figure out how many sessions you'll need.
 
 **Prompt:**
+
 ```
-/mega-resume-interviewer
+/super-resume-interviewer
 
 Before we begin the actual interviews, I want to do a planning session. I have a list of client companies and employers I've worked with. Help me organize them into the best interview order, and estimate how many sessions we'll need.
 
@@ -111,6 +115,7 @@ Then suggest an interview order (most impactful first) and a session plan.
 ```
 
 **After this session:**
+
 - Update `employers.md` with the confirmed order and any date info
 - Update the status of Session Zero to ✅
 
@@ -119,16 +124,16 @@ Then suggest an interview order (most impactful first) and a session plan.
 ## Employer Sessions (One Per Client)
 
 **When:** One session per employer. Can do multiple per day if you have time and energy.
-**Goal:** Full interview of one employer → formatted Markdown block appended to `mega-resume.md`
+**Goal:** Full interview of one employer → formatted Markdown block appended to `super-resume.md`
 
 **Recommended pace:** 1-2 per day, ~30-45 minutes each
 
 ### Starting Prompt
 
 ```
-/mega-resume-interviewer
+/super-resume-interviewer
 
-You are helping me build my mega-resume — a comprehensive, private career narrative document covering development work. This document will be used by an n8n workflow to auto-tailor resumes for job descriptions.
+You are helping me build my super-resume — a comprehensive, private career narrative document covering development work. This document will be used by an n8n workflow to auto-tailor resumes for job descriptions.
 
 My background: [Paste your title and primary stack here — e.g., "Senior Full-Stack Developer specializing in TypeScript, React, Node.js, and AWS. Based in Seattle, WA."]
 
@@ -150,7 +155,8 @@ Start by acknowledging where we are in the project. Then begin the interview for
 ### After the Session
 
 Claude will produce the employer block. Review it, then:
-1. Copy the block into `mega-resume.md` (or ask Claude to write it there directly)
+
+1. Copy the block into `super-resume.md` (or ask Claude to write it there directly)
 2. Update `employers.md`: change status to ✅
 3. Add a line to the Session Log in `employers.md`
 
@@ -162,10 +168,11 @@ Claude will produce the employer block. Review it, then:
 **Goal:** Build the top-level skills tables used for n8n keyword matching.
 
 **Prompt:**
-```
-/mega-resume-interviewer
 
-All employer sessions are complete. Now let's run the Global Skills Inventory session. This will produce the top-level skills section of my mega-resume, which the n8n tailoring workflow will use for keyword matching.
+```
+/super-resume-interviewer
+
+All employer sessions are complete. Now let's run the Global Skills Inventory session. This will produce the top-level skills section of my super-resume, which the n8n tailoring workflow will use for keyword matching.
 
 I want to cover:
 - Languages & Runtimes
@@ -181,7 +188,8 @@ Interview me through each section, one question at a time. At the end, produce t
 ```
 
 **After this session:**
-- Paste the Skills Inventory section at the top of `mega-resume.md` (above the employer blocks)
+
+- Paste the Skills Inventory section at the top of `super-resume.md` (above the employer blocks)
 - Update session tracker status to ✅
 
 ---
@@ -189,13 +197,14 @@ Interview me through each section, one question at a time. At the end, produce t
 ## Final Assembly Session
 
 **When:** After the Global Skills session is done.
-**Goal:** Produce the complete, assembled `mega-resume.md` document.
+**Goal:** Produce the complete, assembled `super-resume.md` document.
 
 **Prompt:**
-```
-/mega-resume-interviewer
 
-All interview sessions are complete. Now I need you to assemble the final mega-resume document. Use all the employer blocks and the global skills inventory we've built together.
+```
+/super-resume-interviewer
+
+All interview sessions are complete. Now I need you to assemble the final super-resume document. Use all the employer blocks and the global skills inventory we've built together.
 
 The final document should include:
 
@@ -205,9 +214,9 @@ The final document should include:
 4. Career Narrative (all employer blocks in reverse chronological order)
 5. A "Keyword Cloud" section — a flat comma-separated list of every technology, tool, framework, and methodology mentioned anywhere in the document, for n8n regex matching
 
-Format it as clean Markdown. I'll save it as mega-resume.md in a private GitHub repo.
+Format it as clean Markdown. I'll save it as super-resume.md in a private GitHub repo.
 
-After generating it, also give me a brief summary of my strongest positioning angles — what types of roles and companies should this mega-resume be targeting?
+After generating it, also give me a brief summary of my strongest positioning angles — what types of roles and companies should this super-resume be targeting?
 ```
 
 ---
@@ -217,10 +226,11 @@ After generating it, also give me a brief summary of my strongest positioning an
 Use these any time you remember something you missed, want to add more detail, or want to update a block after a new project.
 
 **Prompt template:**
-```
-/mega-resume-interviewer
 
-I want to add to / update the [EMPLOYER NAME] block in my mega-resume. Here's what I want to add:
+```
+/super-resume-interviewer
+
+I want to add to / update the [EMPLOYER NAME] block in my super-resume. Here's what I want to add:
 [DESCRIBE WHAT YOU WANT TO ADD]
 
 Interview me about this, then update the block and show me the revised version.
@@ -242,7 +252,7 @@ Interview me about this, then update the block and show me the revised version.
 ## Final Document Structure (Target)
 
 ```
-mega-resume.md
+super-resume.md
 ├── Header (Name, Location, Contact, Last Updated)
 ├── Professional Summary
 ├── Global Skills Inventory
@@ -273,12 +283,13 @@ mega-resume.md
 
 ## n8n Integration Reminder
 
-Once `mega-resume.md` is complete:
-- Store it in a **private GitHub Gist** or private repo (`mega-resume` or similar)
+Once `super-resume.md` is complete:
+
+- Store it in a **private GitHub Gist** or private repo (`super-resume` or similar)
 - In your n8n workflow, use a **GitHub node** or **HTTP Request node** to fetch the raw Markdown content
 - The **Keyword Cloud** section at the bottom is designed for regex/keyword matching in n8n's Code node
 - Feed the relevant employer blocks + skills section into the LLM tailoring node for each job description
 
 ---
 
-*Mega-resume interview plan — fill in your name and date in the header above.*
+_Super-resume interview plan — fill in your name and date in the header above._

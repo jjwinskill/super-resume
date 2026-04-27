@@ -1,6 +1,6 @@
-# Mega-Resume
+# Super-Resume
 
-A Claude Code project for building a comprehensive, private career document — your "mega-resume" — through structured AI interviews. The finished document becomes the source of truth for an n8n workflow that auto-generates tailored resumes per job description.
+A Claude Code project for building a comprehensive, private career document — your "super-resume" — through structured AI interviews. The finished document becomes the source of truth for an n8n workflow that auto-generates tailored resumes per job description.
 
 ## What it is
 
@@ -26,8 +26,8 @@ Prerequisites:
 ### 1. Clone and initialize
 
 ```bash
-git clone https://github.com/your-username/mega-resume.git
-cd mega-resume
+git clone https://github.com/your-username/super-resume.git
+cd super-resume
 ```
 
 ### 2. Fill in your profile
@@ -55,28 +55,28 @@ See `INTERVIEW-PLAN.md` for the complete session guide and copy-paste prompts. T
 | Step | What to do |
 |------|------------|
 | **Session Zero** | Plan your interview order with Claude |
-| **Employer Sessions** | One session per employer — `/mega-resume-interviewer` |
+| **Employer Sessions** | One session per employer — `/super-resume-interviewer` |
 | **Global Skills** | After all employers are done |
-| **Final Assembly** | Produce the complete `mega-resume.md` |
+| **Final Assembly** | Produce the complete `super-resume.md` |
 
-Start any session by typing `/mega-resume-interviewer` in Claude Code.
+Start any session by typing `/super-resume-interviewer` in Claude Code.
 
 ---
 
 ## File structure
 
 ```
-mega-resume/
+super-resume/
 ├── CLAUDE.md                          ← Fill in your profile here
 ├── employers.md                       ← Session tracker
-├── mega-resume.md                     ← The output (starts empty)
+├── super-resume.md                     ← The output (starts empty)
 ├── session-notes.md                   ← Scratch pad
 ├── INTERVIEW-PLAN.md                  ← Full guide and session prompts
 └── .claude/
     ├── agents/
-    │   └── mega-resume-agent.md       ← Dedicated interview agent
+    │   └── super-resume-agent.md       ← Dedicated interview agent
     └── skills/
-        └── mega-resume-interviewer/
+        └── super-resume-interviewer/
             ├── SKILL.md
             └── references/
                 ├── schema.md          ← Employer block template
@@ -87,11 +87,11 @@ mega-resume/
 
 ## Keeping your personal data private
 
-`mega-resume.md` will contain your full career history — keep it private.
+`super-resume.md` will contain your full career history — keep it private.
 
 **Recommended setup:**
 - Keep this repo public (it's just the template)
-- Store your completed `mega-resume.md` in a **private** GitHub Gist or separate private repo
+- Store your completed `super-resume.md` in a **private** GitHub Gist or separate private repo
 - Point your n8n workflow at the private raw URL
 
 Alternatively: work on a local branch that you never push.
@@ -100,7 +100,7 @@ Alternatively: work on a local branch that you never push.
 
 ## n8n integration
 
-Once `mega-resume.md` is complete, an n8n workflow can:
+Once `super-resume.md` is complete, an n8n workflow can:
 
 1. Fetch the raw Markdown via a GitHub or HTTP Request node
 2. Use the **Keyword Cloud** section for regex matching against a job description
