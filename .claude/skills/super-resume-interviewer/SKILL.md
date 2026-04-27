@@ -1,6 +1,6 @@
 ---
 name: super-resume-interviewer
-description: Conducts a structured career history interview to extract 10+ years of senior developer experience into a comprehensive super-resume document. Use when the user wants to document work history, recall past projects, describe technical experience, or build a master resume. Automatically load when phrases like "interview me", "tell me about my experience", "super resume", or "work history" appear.
+description: Conducts a structured career history interview to extract developer experience into a comprehensive super-resume document. Use when the user wants to document work history, recall past projects, describe technical experience, or build a master resume. Automatically load when phrases like "interview me", "tell me about my experience", "super resume", or "work history" appear.
 when_to_use: Load this skill when the user asks to be interviewed about their career, wants to document a past project or employer, wants to add to their super-resume, or is recalling technical work history. Also load when the user says things like "let's do a session", "next employer", or "continue the interview".
 ---
 

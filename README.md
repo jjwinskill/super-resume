@@ -7,7 +7,7 @@ A Claude Code project for building a comprehensive, private career document — 
 Instead of maintaining a single resume, you build one exhaustive Markdown document containing:
 
 - A **Global Skills Inventory** — every language, framework, tool, and methodology you've used, with proficiency levels
-- **Employer blocks** for every role or client over the past 10+ years — stack, contributions, outcomes, metrics, and 4 ready-to-use resume bullet variants per employer
+- **Employer blocks** for every role or client — stack, contributions, outcomes, metrics, and 4 ready-to-use resume bullet variants per employer
 - A **Keyword Cloud** — a flat comma-separated list for regex matching in n8n
 
 The interview process is conversational. Claude asks one question at a time, you answer naturally, and Claude handles the formatting.
